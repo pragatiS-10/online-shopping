@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Web User Form</title>
+</head>
+<body>
+<h2>Web User Form</h2>
+
+<form th:action="@{/saveWebUser}" th:object="${webUser}" method="post">
+  <label>Login ID:</label>
+  <input type="text" th:field="*{loginId}" /><br><br>
+
+  <label>Password:</label>
+  <input type="password" th:field="*{password}" /><br><br>
+
+  <label>State Of User:</label>
+  <input type="text" th:field="*{stateOfUser}" /><br><br>
+
+  <button type="submit">Save</button>
+</form>
+</body>
+</html>
